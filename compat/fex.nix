@@ -50,6 +50,7 @@ upstream.overrideAttrs (old: {
       "host-environment-isolation"
       "alsa-mixer-callbacks"
       "wayland-proxy-interface"
+      "cmake-depend-fix"
     ]);
   postPatch = (old.postPatch or "") + ''
     ${lib.getExe python3} ${./thunk-paths.py} Data/ThunksDB.json \
